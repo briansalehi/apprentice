@@ -28,6 +28,4 @@ A plan is a Markdown file at `tutorials/<name>.md`, one per goal. It holds:
 - **Progress:** the current step, a short log, and open questions. A later session continues from this alone.
 - **Steps:** a numbered checklist, each step small enough to write and save in a few minutes.
 
-Blinkenlights is older than this format and is divided into stages without checkboxes.
-
 The code of a tutorial lives in its own directory at the root of the repository.
