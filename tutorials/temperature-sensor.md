@@ -1,6 +1,6 @@
-# TMP102 Sensor
+# Temperature Sensor
 
-A temperature sensor practice project from kernel driver to updatable image.
+A TMP102 sensor practice project from kernel driver to updatable image.
 
 ## Goal
 
@@ -14,9 +14,9 @@ Current: step 1, not started.
 
 - No code exists yet.
 
-## Relation to Blinkenlights
+## Relation to Lights
 
-`tutorials/blinkenlights.md` covers many kernel subsystems, one LED each. This plan follows a single device through every layer.
+`tutorials/lights.md` covers many kernel subsystems, one LED each. This plan follows a single device through every layer.
 
 | Needed here | Comes from |
 |---|---|
@@ -106,7 +106,7 @@ Read: `Documentation/i2c/i2c-stub.rst`, `Documentation/i2c/writing-clients.rst`,
   - Why: regmap handles the byte order, locking, and caching. It also works on both the stub, which only speaks SMBus, and the Pi.
 - [ ] 8. Check the chip in `probe`
   - What: read the configuration register and return errors with `dev_err_probe`. Bits 13 and 14 always read as 1, so warn when they do not.
-  - Why: the TMP102 has no ID register. This read is the only early sign that something answers.
+  - Why: the Temperature Sensor has no ID register. This read is the only early sign that something answers.
 - [ ] 9. Declare the temperature channel
   - What: one `iio_chan_spec` of type `IIO_TEMP` that offers raw and scale.
 - [ ] 10. Implement `read_raw`
@@ -125,7 +125,7 @@ Read: `Documentation/i2c/i2c-stub.rst`, `Documentation/i2c/writing-clients.rst`,
 
 ### Part B: The real sensor
 
-Needs Blinkenlights stage 0.
+Needs Lights stage 0.
 
 - [ ] 14. Wire the sensor and find it
   - What: connect 3.3 V, ground, SDA (GPIO 2), and SCL (GPIO 3), with ADD0 to ground. Enable I2C and run `i2cdetect -y 1`.
@@ -237,7 +237,7 @@ Read: the "Guide for Debian Maintainers", and `man debhelper`.
 
 ### Part H: Yocto and updates
 
-Needs Blinkenlights stages 14 and 15.
+Needs Lights stages 14 and 15.
 
 - [ ] 43. Add the layer
   - Where: `tmp102/yocto/meta-tmp102/`.
