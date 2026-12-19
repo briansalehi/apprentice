@@ -1,4 +1,4 @@
-# Blinkenlights
+# Lights
 
 ## Goal
 

@@ -6,8 +6,8 @@ Hands-on tutorials that I work through with a tutor agent in Neovim. The tutor e
 
 | Plan | What it builds |
 |---|---|
-| [Blinkenlights](tutorials/blinkenlights.md) | A tour of the Linux kernel with one LED per stage, from a device tree overlay to I2C, SPI, PWM, block, and network drivers on a Raspberry Pi 4 |
-| [TMP102 sensor](tutorials/tmp102-sensor.md) | One I2C temperature sensor taken through the whole stack: kernel driver, D-Bus service, Debian packages, and a Yocto image with updates and rollback |
+| [Lights](tutorials/lights.md) | A tour of the Linux kernel with one LED per stage, from a device tree overlay to I2C, SPI, PWM, block, and network drivers on a Raspberry Pi 4 |
+| [Temperature Sensor](tutorials/tmperature-sensor.md) | One I2C temperature sensor taken through the whole stack: kernel driver, D-Bus service, Debian packages, and a Yocto image with updates and rollback |
 
 Both can be worked on side by side. The TMP102 plan names the Blinkenlights stages it relies on.
 
