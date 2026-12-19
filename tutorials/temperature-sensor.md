@@ -1,6 +1,6 @@
 # Temperature Sensor
 
-A TMP102 sensor practice project from kernel driver to updatable image.
+A practice project using TMP102 sensor from kernel driver to updatable image.
 
 ## Goal
 
